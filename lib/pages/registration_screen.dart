@@ -169,7 +169,7 @@ class _SignupScreenState extends State<SignupScreen> {
     ) {
     showSnackBar(msg: 'All Fields are required!');
     }else{
-AuthController.to.registerationRequest( nameController.text,
+AuthController.to.registrationRequest( nameController.text,
     phoneController.text,
     selectedDistrict!,
     selectedArea!,
